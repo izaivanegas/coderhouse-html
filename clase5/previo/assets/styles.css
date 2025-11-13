@@ -1,0 +1,30 @@
+.container {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  grid-template-rows: 100px 200px 100px;
+  grid-template-areas:
+    "header header header"
+    "sidebar main ."
+    "footer footer footer";
+  gap: 10px 20px;
+}
+
+
+.header {
+    grid-area: header;
+    background-color: lightcoral;
+}
+.sidebar {
+    grid-area: sidebar;
+    background-color: lightgreen;           
+}
+.main {
+    grid-area: main;
+    background-color: lightblue;
+
+}
+.footer {
+    grid-area: footer;
+    background-color: lightgoldenrodyellow
+    ;   
+}
